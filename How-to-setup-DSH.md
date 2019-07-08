@@ -1,4 +1,4 @@
-Today, we are going to discuss about a similar tool called DSH. It stands for Distributed shell (or dancer’s shell). Using DSH, we can run a linux command on multiple hosts at a time. It is free and open source utility written using C programming language.
+Today, we are going to discuss DSH. It stands for Distributed shell (or dancer’s shell). Using DSH, we can run a linux command on multiple hosts at a time. It is free and open source utility written using C programming language.
 DSH – Run A Linux Command On Multiple Hosts At A Time
 Install DSH<br>
 `$ sudo apt-get install dsh`
