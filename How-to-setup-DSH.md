@@ -22,7 +22,7 @@ To do so, create/edit the machines.list file and add the remote hosts.
 
 Add the remote host’s IP or Hostname one by one as shown below.
 
-`192.168.43.100 `
+`192.168.43.100`<br>
 `192.168.43.101`
 
 Next to use it with this script run 
